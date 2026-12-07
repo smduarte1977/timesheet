@@ -9,7 +9,7 @@
 export const CENTRAL = {
   url: 'https://labdcefxptaclytorzoy.supabase.co',
   chave: 'sb_publishable_6cNRRCvQ0UZZremOXdXg9A_AXEFvJHT', // chave pública
-  hub: 'https://neoradarsystems.com',
+  hub: (location.hostname === 'neoradarsystems.vercel.app' ? 'https://neoradarsystems.vercel.app' : 'https://neoradarsystems.com'), // espelho Vercel (acesso Petrobras) ou domínio oficial
 };
 const FUNCAO_ENTRAR = `${CENTRAL.url}/functions/v1/neoradar-entrar`;
 const FUNCAO_SENHA = `${CENTRAL.url}/functions/v1/senha-provisoria`;
